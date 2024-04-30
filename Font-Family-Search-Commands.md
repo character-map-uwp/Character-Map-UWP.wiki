@@ -1,7 +1,7 @@
 Note: This document contain pre-release information not currently enabled in the released Store build of Character Map UWP.
 
 
-The font list search box (and collection management view font search box) supports a number of search commands outside of the default font-family name searching, enabled by prefixing your search query with certain keyphrases.
+The font list search box (and collection management view font search box) supports a number of search commands outside of the default font-family name searching, enabled by prefixing your search query with certain keyphrases detailed below.
 
 ## `char:` Search for font containing specific characters
 Searches for font families that contain fonts with the specified glyphs
