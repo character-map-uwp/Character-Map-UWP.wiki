@@ -1,7 +1,7 @@
 # Main Screen
 
 ### Global shortcuts
-- `F11` _or_ `Win` + `Shift` + `Enter` : Toggle fullscreen
+- `F11` _or_ `WIN` + `SHIFT` + `ENTER` : Toggle fullscreen
 - `CTRL` + `K` : Open Font Compare window
 
 ### View shortcuts
@@ -21,3 +21,7 @@
 - `CTRL` + `E` : Open export glyphs view for the current font
 - `CTRL` + `P` : Open print view for current font
 - `CTRL` + `I` : Open calligraphy view for the current font
+- `CTRL` + `Q` : Add the current font to the Quick Compare window. For variable fonts, adds with the current selected variations.
+- `CTRL` + `C` : Copies the current glyph to the clipboard
+- `CTRL` + `SHIFT` + `C` : Copies the current glyph to the clipboard as an SVG image
+- `CTRL` + `ALT` + `C` : Copies the current glyph to the clipboard as a PNG image
