@@ -4,7 +4,7 @@ You don't have to save individual glyphs as SVG files if you just want to copy t
 
 
 ## Find a Glyph in other fonts
-Found a glyph or symbol you like in the Character Map, and want to find other fonts that contain the same Unicode codepoint? Right click (or tap & hold) the character on the character map and choose "Find in other fonts". This will perform an advanced search for you and show all the other fonts that that contain this character point in the Font List.
+Found a glyph or symbol you like in the Character Map, and want to find other fonts that contain the same Unicode codepoint? Right click (or tap & hold) the character on the character map and choose "Find in other fonts". This will perform an [advanced search](/character-map-uwp/Character-Map-UWP/wiki/Font-Family-Search-Commands#char-search-for-font-containing-specific-characters) for you and show all the other fonts that that contain this character point in the Font List.
 
 <img width="222" alt="image" src="https://github.com/character-map-uwp/Character-Map-UWP/assets/2319473/799b6352-d975-461c-baf0-d68dfe4d868a">
 
