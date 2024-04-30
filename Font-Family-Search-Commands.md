@@ -17,7 +17,7 @@ _Note: this search is CPU intensive the first time it is run and will significan
 
 Examples: 
 - `filepath: \users\` will find font families containing font files installed to the users local windows account, and not for all windows users
-- `filepath: \windows\fonts` will find font families containing font files installed to windows for all users
+- `filepath: \windows\fonts\` will find font families containing font files installed to windows for all users
 - `filepath: livetype` will find font families containing font files with `livetype` in their file path. This is useful for finding all fonts installed by Adobe Creative Cloud.
 - `filepath: .ttf` will find all font families containing font file with `.ttf` file extensions
 
