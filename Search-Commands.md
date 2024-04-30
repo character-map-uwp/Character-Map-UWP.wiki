@@ -1,0 +1,35 @@
+Note: This document contain pre-release information not currently enabled in the released Store build of Character Map UWP.
+
+
+The font list search box (and collection management view font search box) supports a number of search commands outside of the default font-family name searching, enabled by prefixing your search query with certain keyphrases.
+
+## `char:` Search for font containing specific characters
+Searches for font families that contain fonts with the specified glyphs
+
+Examples:
+- `char: abc` returns all font families containing font files with the letters `a`, `b` and `c`
+- `char: ←↗` returns all font families containing font files that have both the glyphs `←` and `↗`
+
+## `filepath:` Search for fonts by file path
+Performs partial matching on the file path, if the font has one
+
+_Note: this search is CPU intensive the first time it is run and will significantly affect the apps memory usage (as file path data must be loaded for every font)_
+
+Examples: 
+- `filepath: \users\` will find font families containing font files installed to the users local windows account, and not for all windows users
+- `filepath: \windows\fonts` will find font families containing font files installed to windows for all users
+- `filepath: livetype` will find font families containing font files with `livetype` in their file path. This is useful for finding all fonts installed by Adobe Creative Cloud.
+- `filepath: .ttf` will find all font families containing font file with `.ttf` file extensions
+
+## `foundry:` Search for fonts by Foundry/Manufacturer
+Performs partial matching of the fonts foundry/manufacturer metadata field
+
+Examples:
+- `foundry: monotype` returns all font families containing font files that have `monotype` inside their manufacturer metadata field
+- `foundry: microsoft` returns all font families containing font files that have `microsoft` inside their manufacturer metadata field
+
+## `designer:` Search for fonts by Designer
+Performs partial matching of the fonts designer metadata field
+
+Examples:
+- `designer: monotype type` returns all font families containing font files that have `monotype type` inside their designer metadata field
