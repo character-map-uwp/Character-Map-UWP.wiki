@@ -18,8 +18,8 @@ Performs partial matching on the file path, if the font has one
 _Note: this search is CPU intensive the first time it is run and will significantly affect the apps memory usage (as file path data must be loaded for every font)_
 
 Examples: 
-- `filepath: \users\` will find font families containing font files installed to the users local windows account, and not for all windows users
-- `filepath: \windows\fonts\` will find font families containing font files installed to windows for all users
+- `filepath: \APPDATA\LOCAL\MICROSOFT\WINDOWS\FONTS\` will find font families containing font files installed to the users local windows account, and not for all windows users
+- `filepath: c:\windows\fonts\` will find font families containing font files installed to windows for all users
 - `filepath: livetype` will find font families containing font files with `livetype` in their file path. This is useful for finding all fonts installed by Adobe Creative Cloud.
 - `filepath: .ttf` will find all font families containing font file with `.ttf` file extensions
 
