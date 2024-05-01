@@ -20,7 +20,7 @@ Performs partial matching on the file path, if the font has one
 Examples: 
 - `filepath: \APPDATA\LOCAL\MICROSOFT\WINDOWS\FONTS\` will find font families containing font files installed to the users local windows account, and not for all windows users
 - `filepath: C:\WINDOWS\FONTS\` will find font families containing font files installed to Windows on the C:\ drive for all users
-- `filepath: \ROAMING\ADOBE\CORESYNC\` will find font families containing font files with `\ROAMING\ADOBE\CORESYNC\` in their file path. This is useful for finding all fonts installed by Adobe Creative Cloud.
+- `filepath: \ROAMING\ADOBE\CORESYNC\` will find font families containing font files with `\ROAMING\ADOBE\CORESYNC\` in their file path. This is useful for finding font families installed by Adobe Creative Cloud.
 - `filepath: .ttf` will find all font families containing font file with `.ttf` file extensions
 
 ## `foundry:` Search for fonts by Foundry/Manufacturer
