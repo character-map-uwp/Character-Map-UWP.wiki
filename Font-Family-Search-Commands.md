@@ -3,7 +3,7 @@ Note: This document contain pre-release information not currently enabled in the
 The font list search box (and collection management view font search box) supports a number of search commands outside of the default font-family name searching, enabled by prefixing your search query with certain keyphrases detailed below.
 
 ## `char:` Search for font containing specific characters
-Searches for font families that contain fonts with the specified glyphs
+Searches for font families that contain fonts with all of the specified glyphs
 
 Examples:
 - `char: abc` returns all font families containing font files that have all the letters `a`, `b` and `c`
