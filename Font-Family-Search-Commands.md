@@ -6,7 +6,7 @@ The font list search box (and collection management view font search box) suppor
 Searches for font families that contain fonts with the specified glyphs
 
 Examples:
-- `char: abc` returns all font families containing font files all the letters `a`, `b` and `c`
+- `char: abc` returns all font families containing font files that have all the letters `a`, `b` and `c`
 - `char: ←↗` returns all font families containing font files that have both the glyphs `←` and `↗`
 - `char: 嘉` returns all font families containing the ideograph `嘉`
 <img width="207" alt="image" src="https://github.com/character-map-uwp/Character-Map-UWP/assets/2319473/1769d3f4-fcb5-4dbc-b063-7f6fff1dc4e0">
