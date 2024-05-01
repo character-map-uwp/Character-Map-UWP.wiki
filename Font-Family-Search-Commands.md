@@ -15,7 +15,7 @@ Examples:
 ## `filepath:` Search for fonts by file path
 Performs partial matching on the file path, if the font has one
 
-_Note: this search is CPU intensive the first time it is run and will significantly affect the apps memory usage (as file path data must be loaded for every font)_
+**Note: this search is CPU intensive the first time it is run and may take a few seconds to complete, and will significantly increase the apps memory usage (as file path data must be loaded for every font)**
 
 Examples: 
 - `filepath: \APPDATA\LOCAL\MICROSOFT\WINDOWS\FONTS\` will find font families containing font files installed to the users local windows account, and not for all windows users
