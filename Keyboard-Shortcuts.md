@@ -1,7 +1,7 @@
 # Main Screen
 
 ### Global shortcuts
-- `F11` _or_ `WIN` + `SHIFT` + `ENTER` : Toggle fullscreen
+- `F11`   _or_   `WIN`+`SHIFT`+`ENTER` : Toggle fullscreen
 - `CTRL` + `K` : Open Font Compare window
 
 ### View shortcuts
