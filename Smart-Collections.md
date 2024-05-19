@@ -18,7 +18,7 @@ To create a new smart collection, go to **Settings -> Collections -> Create New*
 Search for fonts by file path. Performs partial matching on the file path, if the font has one.
 
 #### Example filters
-Example | Filter Value | Description 
+Example Name | Filter Value | Description 
 --- | --- | --- 
 User Installed Fonts | `\APPDATA\LOCAL\MICROSOFT\WINDOWS\FONTS\`| Find font families containing font files installed to the users local windows account, and not for all windows users.
 Windows Installed Fonts | `C:\WINDOWS\FONTS\` | Find font families containing font files installed to Windows on the C:\ drive for all users to use.
@@ -31,7 +31,7 @@ Search for fonts by Foundry/Manufacturer. Performs partial matching of the fonts
 
 #### Examples Filters
 
-Example | Filter Value | Description 
+Example Name | Filter Value | Description 
 --- | --- | --- 
 Monotype | `monotype` | Returns font families containing font files that have `monotype` inside their manufacturer metadata field.
 Microsoft | `microsoft` | Returnsfont families containing font files that have `microsoft` inside their manufacturer metadata field.
