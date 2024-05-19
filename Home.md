@@ -5,7 +5,7 @@ Welcome to the Character Map UWP Wiki. Please use the sidebar to choose the topi
 
 Subject| Link
 --- | --- 
-Report a bug | https://github.com/character-map-uwp/Character-Map-UWP/issues
+Report an issue | https://github.com/character-map-uwp/Character-Map-UWP/issues
 Request a new feature | https://github.com/character-map-uwp/Character-Map-UWP/discussions 
 Work on a translation | https://github.com/character-map-uwp/Character-Map-UWP/issues/149
 
