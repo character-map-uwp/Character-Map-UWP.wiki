@@ -3,7 +3,7 @@
 Smart collections are automatically updating collections that you define with search filters. The syntax follows the [Font Family Search Syntax](https://github.com/character-map-uwp/Character-Map-UWP/wiki/Font-Family-Search-Commands).
 - A smart collection can contain multiple active filters
 - Only one value can be active for each filter
-- You cannot manually add a font to a smart collection
+- You cannot manually add a font family to a smart collection
 
 To create a new smart collection, go to **Settings -> Collections -> Create New**.
 
