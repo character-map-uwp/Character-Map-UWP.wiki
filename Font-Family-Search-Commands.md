@@ -1,5 +1,3 @@
-> _This page contains pre-release documentation for a feature that will be introduced in a future release of Character Map UWP._
-
 The font list search box (and collection management view font search box) supports a number of search commands outside of the default font-family name searching, enabled by prefixing your search query with certain keyphrases detailed below.
 
 ## `char:` Search for font containing specific characters
