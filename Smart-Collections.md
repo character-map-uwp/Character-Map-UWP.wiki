@@ -35,5 +35,5 @@ Monotype | `monotype` | Returns font families containing font files that have `m
 Microsoft | `microsoft` | Returns font families containing font files that have `microsoft` inside their manufacturer metadata field.
 
 ------------
-### Designer `designer:` 
+### Designer Filter `designer:` 
 Search for fonts by Designer. Performs partial matching of the fonts designer metadata field.
