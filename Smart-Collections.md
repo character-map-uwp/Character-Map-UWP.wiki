@@ -1,5 +1,3 @@
-> _This page contains pre-release documentation for a feature that will be introduced in a future release of Character Map UWP._
-
 Smart collections are automatically updating collections that you define with search filters. The syntax follows the [Font Family Search Syntax](https://github.com/character-map-uwp/Character-Map-UWP/wiki/Font-Family-Search-Commands).
 - A smart collection can contain multiple active filters
 - Only one value can be active for each filter
@@ -34,7 +32,7 @@ Search for fonts by Foundry/Manufacturer. Performs partial matching of the fonts
 Example Name | Filter Value | Description 
 --- | --- | --- 
 Monotype | `monotype` | Returns font families containing font files that have `monotype` inside their manufacturer metadata field.
-Microsoft | `microsoft` | Returnsfont families containing font files that have `microsoft` inside their manufacturer metadata field.
+Microsoft | `microsoft` | Returns font families containing font files that have `microsoft` inside their manufacturer metadata field.
 
 ------------
 ### Designer `designer:` 
