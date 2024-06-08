@@ -37,3 +37,14 @@ Microsoft | `microsoft` | Returns font families containing font files that have 
 ------------
 ### Designer Filter `designer:` 
 Search for fonts by Designer. Performs partial matching of the fonts designer metadata field.
+
+------------
+### Character Filter `char:`
+Searches for font families that contain font faces with all of the specified glyphs
+
+Examples:
+Filter Value | Description 
+--- | --- 
+`abc` | Returns font families containing font files that have all the letters `a`, `b` and `c`
+`←↗` | Returns font families containing font files that have both the glyphs `←` and `↗`
+`嘉` | Returns font families containing font files that contain the ideograph `嘉`
