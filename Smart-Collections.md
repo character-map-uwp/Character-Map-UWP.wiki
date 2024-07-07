@@ -19,8 +19,9 @@ Search for fonts by file path. Performs partial matching on the file path, if th
 Example Name | Filter Value | Description 
 --- | --- | --- 
 User Installed Fonts | `\APPDATA\LOCAL\MICROSOFT\WINDOWS\FONTS\`| Find font families containing font files installed to the users local windows account, and not for all windows users.
-Windows Installed Fonts | `C:\WINDOWS\FONTS\` | Find font families containing font files installed to Windows on the C:\ drive for all users to use.
+Global Installed Fonts | `C:\WINDOWS\FONTS\` | Find font families containing font files installed to Windows on the C:\ drive for all users to use.
 Adobe CC Fonts | `\ROAMING\ADOBE\CORESYNC\` | Find font families containing font files installed to the local users account by Adobe Creative Cloud. 
+Microsoft Store Fonts | `WINDOWSAPPS` | Find font families containing font files installed from the Microsoft Store app
 
 
 ------------
