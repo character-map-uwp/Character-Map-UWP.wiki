@@ -1,5 +1,8 @@
 The font list search box (and collection management view font search box) supports a number of search commands outside of the default font-family name searching, enabled by prefixing your search query with certain keyphrases detailed below.
 
+> [!TIP] 
+> _The same syntax can be used to create automatically updating Smart Collections_
+
 ## `char:` Search for font containing specific characters
 Searches for font families that contain fonts with all of the specified glyphs
 
