@@ -4,7 +4,7 @@ The **Font Subsetter** in Character Map UWP is a lightweight, MVP (Minimum Viabl
 
 It allows developers to create optimized, lightweight font packages containing only the specific glyphs needed for their applications, or merge custom SVG icons into a single font file.
 
-Although it technically works with most monochromatic font files, it has only be designed with Microsoft Icon fonts in mind, and is not currently a fully-tested font subsetter.
+Although it _can_ technically work with most monochromatic font files it is not currently a fully-tested font subsetter, and only tested to work properly with Microsoft icon fonts.
 
 ---
 
