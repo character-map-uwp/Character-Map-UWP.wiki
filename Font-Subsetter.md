@@ -1,6 +1,6 @@
 # Font Subsetter Guide & Limitations
 
-The **Font Subsetter** in Character Map UWP is a lightweight, MVP (Minimum Viable Product) tool designed primarily for subsetting, merging, and customizing icon fonts (such as *Segoe MDL2 Assets*, *Segoe Fluent Icons*, or *Google Material Icons*). 
+The **Font Subsetter** in Character Map UWP is a lightweight, MVP (Minimum Viable Product) tool designed primarily for subsetting, merging, and customizing basic icon fonts (such as *Segoe MDL2 Assets*, *Segoe Fluent Icons*, or *Google Material Icons*). 
 
 It allows developers to create optimized, lightweight font packages containing only the specific glyphs needed for their applications, or merge custom SVG icons into a single font file.
 
