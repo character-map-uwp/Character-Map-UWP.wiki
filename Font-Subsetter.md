@@ -18,7 +18,8 @@ Although it _can_ technically work with most monochromatic font files it is not 
    > You can hold and drag to re-arrange fonts.
 
 > [!TIP]
-   > *Tip:* For Windows UI development, have a Segoe font listed first to maintain metric alignment. You can hold and drag to re-arrange fonts.
+   > For Windows UI development, have a Segoe MDL2 or Fluent Icons font listed first to maintain metric alignment.
+
 4. **Choose Glyphs**: Check the checkboxes next to the specific characters/glyphs you want to include in the output subset.
 5. **Import Custom SVGs (Optional)**:
    * The `Add SVG` button allows you to include custom SVG files in the font. See below for restrictions.
