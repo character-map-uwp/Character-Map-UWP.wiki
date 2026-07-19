@@ -12,21 +12,27 @@ Although it technically works with most monochromatic font files, it has only be
 
 1. **Open the Subsetter**: Navigate to the **Subsetter** tab or view in the application.
 2. **Add Source Fonts**: Import the fonts containing the glyphs you want to merge or subset.
-3. **Select Base Metrics**: 
    * The first font in the list of source files acts as the **Base Font**. 
    * The output `.ttf` file will inherit its metrics (em-size, ascender, descender, line spacing, etc.) from this base font. 
-   * *Tip:* For Windows UI development, have a Segoe font listed first to maintain metric alignment. You can hold and drag to re-arrange fonts.
+> [!TIP] 
+   > You can hold and drag to re-arrange fonts.
+
+> [!TIP]
+   > *Tip:* For Windows UI development, have a Segoe font listed first to maintain metric alignment. You can hold and drag to re-arrange fonts.
 4. **Choose Glyphs**: Check the checkboxes next to the specific characters/glyphs you want to include in the output subset.
 5. **Import Custom SVGs (Optional)**:
-   * You can add custom icons by importing SVG files directly into virtual slots.
-6. **Configure Output Options**: Enter a **Desired Name** (Font Family Name) and **Version String** for the generated font.
-7. **Generate Font**: Click **Save** or **Generate** to export the new TrueType (`.ttf`) file.
+   * The `Add SVG` button allows you to include custom SVG files in the font. See below for restrictions.
+6. In the sidebar, enter your `Desired Name` (Font Family Name) and `Version String` for the output font.
+7. Click `Preview` to see a summary of the font to be generated
+   * You can remove glyphs from the output font here by tapping on a glyph and selecting `Remove`
+8. **Generate Font**: Click **Save** to export the new TrueType (`.ttf`) file. 
+   * You can open the font directly in Character Map UWP click clicking `Open Font` in the export notification
 
 ---
 
 ## Important Quirks and Limitations
 
-While the Subsetter is highly effective for custom icon sets, it has several technical constraints due to its lightweight implementation:
+In it's current early state, the Subsetter has several technical constraints.
 
 ### SVG Import Requirements
 SVG glyph import support bacic, single fill, outline only shapes. Imported SVG's should be monochromatic, single-path / compound path files.
