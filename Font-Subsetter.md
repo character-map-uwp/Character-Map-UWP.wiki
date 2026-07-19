@@ -15,7 +15,7 @@ Although it technically works with most monochromatic font files, it has only be
 3. **Select Base Metrics**: 
    * The first font in the list of source files acts as the **Base Font**. 
    * The output `.ttf` file will inherit its metrics (em-size, ascender, descender, line spacing, etc.) from this base font. 
-   * *Tip:* For Windows UI development, make sure a Segoe font is listed first to maintain metric alignment.
+   * *Tip:* For Windows UI development, have a Segoe font listed first to maintain metric alignment. You can hold and drag to re-arrange fonts.
 4. **Choose Glyphs**: Check the checkboxes next to the specific characters/glyphs you want to include in the output subset.
 5. **Import Custom SVGs (Optional)**:
    * You can add custom icons by importing SVG files directly into virtual slots.
@@ -28,27 +28,24 @@ Although it technically works with most monochromatic font files, it has only be
 
 While the Subsetter is highly effective for custom icon sets, it has several technical constraints due to its lightweight implementation:
 
-### 1. SVG Import Requirements
-SVG glyphs should be monochromatic, single-path / compound path files.
+### SVG Import Requirements
+SVG glyph import support bacic, single fill, outline only shapes. Imported SVG's should be monochromatic, single-path / compound path files.
 
 * **Simplified Path Parsing**: The SVG parser extracts outline data directly using simple XML tag parsing. It looks for `<path d="..." />` elements and processes their path syntax directly.
 * **Ignored Attributes**: Complex SVG tags, visual styling (colors, fills, strokes), gradients, embedded bitmap images, and layout groups (`<g>`) are ignored.
-* **Quirks**: Ensure your SVGs are flattened to single or multiple standard paths with coordinates defined relative to the viewbox. Elements marked with `display:none` or `fill:none` are filtered out.
+* Ensure your SVGs are flattened to single or multiple standard paths with coordinates defined relative to the viewbox. Elements marked with `display:none` or `fill:none` are filtered out.
 
-### Quirks
-* **No Composite Glyphs**: Standard fonts often reuse sub-shapes (e.g. combining an accent mark and a base letter to form a composite glyph). The Subsetter **flattens** all composite glyphs into simple, independent outline paths. This can result in minor file size increases compared to the raw glyph size.
-
-### Advanced OpenType Tables Discarded
+### Unsupported Font Features
 To guarantee a clean output structure, the Subsetter discards several advanced OpenType/TrueType tables:
 * **Hinting Tables**: Tables like `cvt`, `fpgm`, and `prep` are stripped.
 * **Layout and Kerning**: OpenType layout tables like `GPOS` (Glyph Positioning), `GSUB` (Glyph Substitution), and `kern` (kerning values) are discarded. Consequently, the output font will not support ligatures, contextual alternates, or complex script shaping.
 * **Glyph Names**: Internal glyph names are discarded to keep the file format simple.
-
-### 5. Lack of UI Error Notifications
-* If the Subsetter runs into formatting errors—such as a corrupted font file, unsupported vector parameters, or unparseable SVG coordinates—it may silently skip the problematic glyph or file rather than prompting with a detailed error popup. 
-* *Recommendation:* Verify the output font in Character Map UWP after generation to ensure all expected glyphs were compiled successfully.
-
-### 6. Unsupported Features
 * **Color Fonts**: Layered color glyphs (like Segoe UI Emoji) are not supported.
 * **Bitmap Fonts**: Embedded PNG/Bitmap glyphs are stripped.
-* **Variable Fonts**: Variable font axes (weight, slant, width interpolation) are not supported; the output font is always generated as a static, single-variant font face.
+* **Variable Fonts**: Variable font axes (weight, slant, width interpolation) are not supported; the output font is always generated as a static, single-variant font face.#
+* **Composite Glyphs**: Standard fonts often reuse sub-shapes (e.g. combining an accent mark and a base letter to form a composite glyph). The Subsetter **flattens** all composite glyphs into simple, independent outline paths. This can result in minor file size increases compared to the raw glyph size.
+
+### Lack of UI Error Notifications
+* If the Subsetter runs into formatting errors such as a corrupted font file, unsupported vector parameters, or unparseable SVG coordinates, it will currently silently skip the problematic glyph or file rather than showing any form of error.  
+
+
