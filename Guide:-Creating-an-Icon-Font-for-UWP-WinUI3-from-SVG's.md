@@ -88,7 +88,7 @@ Character Map UWP can generate code classes to use in your application, but to d
 
 <img alt="Exported notification" src="https://github.com/user-attachments/assets/8169686d-3438-4fa6-9387-9ce66509ba47" />
 <img alt="Previewing an exported font" src="https://github.com/user-attachments/assets/976bd125-0a98-4c48-8483-06fd88614728" />
-ce66509ba47" />
+
 
 ### 8. Editing your font
 To edit your exported font, open a new Subsetter window and select the "Load Font" button and open your exported font. 
