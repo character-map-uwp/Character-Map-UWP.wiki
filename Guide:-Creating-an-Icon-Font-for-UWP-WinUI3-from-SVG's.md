@@ -34,21 +34,27 @@ This guide will show you how to create a custom icon font for use in UWP/WinUI3 
 2. Remove any colours, bitmap fills, effects, clipping masks.
 3. Clip to the bounds of the SVG
    - If you don't do this, the exported font characters will appear smaller than the default Windows icons
-3. Export your SVG. For Affinity the recommended SVG settings are:
+4. Export your SVG. For Affinity the recommended SVG settings are:
    - `Rasterise`: **Nothing**
    - `Export text as curves`: **Enabled**
    - `Relative Coordinates`: **Disabled**
    - `Use Hex Colors`: **Enabled**
    - `Flatten transforms`: **Enabled**
    - `Set Viewbox`: **Enabled**
+
+> [!IMPORTANT]
+> Make sure you clip your SVG canvas to the shape bounds if your intention is to match the sizing of standard MDL2/Fluent icons.  
+> SVG's will be imported including any whitespace around them - so if you don't want the whitespace, get rid of it now.
    
 
 ### 4. Import your SVGs
 1. Use the `Add SVG` button and select your SVG
 2. Inspect the preview. Character Map UWP will attempt to convert your SVG into a path usuable inside a font, which may result in glyph looking different that the SVG preview.
-<img alt="SVG Import Preview Screen" src="https://github.com/user-attachments/assets/30101752-f4e5-4433-bbd5-1a25455516a8" />
-3. If you're happy, press `Add`, otherwise go back to step 3.
-4. Your list of imported glyphs will show in the list at **A**. Don't worry, if you need to remove a glyph you can do it in the next step.
+<img alt="SVG Import Preview Screen" src="https://github.com/user-attachments/assets/30101752-f4e5-4433-bbd5-1a25455516a8" />  
+
+3. If you're happy, press `Add`, otherwise go back to step 3.  
+4. Your list of imported glyphs will show in the list at **A**.  
+Don't worry, if you need to remove a glyph you can do it in the next step.
 <img alt="Screen with added glyphs" src="https://github.com/user-attachments/assets/b73f1855-9a3c-49c9-a76f-0b6b98e8673e" />
 
 
@@ -61,7 +67,7 @@ Once you've added all your characters, press `Preview` to see your chosen select
 <li>Code generation button. Only available when glyphs have been named</li>
 </ol>
 
-Character Map UWP can generate code classes to use in your application, but to do this, we must first name your glyphs.
+Character Map UWP can generate code classes to use in your application, but to do this, you must first name your glyphs.
 
 1. Click in the bottom area **B** of the glyph you want to name. This will focus a hidden textbox. Enter your name here, and continue for all glyphs.
 2. Naming any glyph will enable the `Code` **C** button. Click this to generate code.
