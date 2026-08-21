@@ -52,7 +52,7 @@ This guide will show you how to create a custom icon font for use in UWP/WinUI3 
 <img alt="Screen with added glyphs" src="https://github.com/user-attachments/assets/b73f1855-9a3c-49c9-a76f-0b6b98e8673e" />
 
 
-### 5. Preview & Generate Code
+### 5. Preview
 Once you've added all your characters, press `Preview` to see your chosen selection.
 <img alt="Preview Screen" src="https://github.com/user-attachments/assets/11c7f285-033f-4cfc-be6c-7695922dc6a1" />
 <ol type="A">
@@ -63,18 +63,36 @@ Once you've added all your characters, press `Preview` to see your chosen select
 
 Character Map UWP can generate code classes to use in your application, but to do this, we must first name your glyphs.
 
-1. Click in the bottom area of the glyph you want to name. This will focus a hidden textbox. Enter your name here, and continue for all glyphs.
-2. Naming any glyph will enable the `Code` button. Click this to generate code.
+1. Click in the bottom area **B** of the glyph you want to name. This will focus a hidden textbox. Enter your name here, and continue for all glyphs.
+2. Naming any glyph will enable the `Code` **C** button. Click this to generate code.
 3. In this Window you can choose from various code formats. `C# UWP Markup Extension` is recommended for UWP/WinUI 3 apps.
 4. Copy or save the code to use later.
 
-### 6. Export
+### 6. Generate Code
+<img alt="Generate Code Popup" src="https://github.com/user-attachments/assets/58a914c0-b09e-4311-b299-9e177cfe19df" />
+<ol type="A">
+<li><i>Named glyphs are required</i></li>
+<li>Copy to clipboard, or Save to a code file</li>
+</ol>  
+
+> [!TIP]
+> You can generate the code at any time after exporting a font by reopening the subsetter, opening exported font file, selecting ALL the glyphs, and then clicking `Preview` -> `Code`
+
+### 7. Export
 1. Click `Save` to export your font file.
 2. After export, click `Open Font File` to preview the ACTUAL exported font file if you desire.
 
-> **Note**
->  Upon exporting, three additional Unicode characters will be added to the font to ensure correct usability: `NULL`, `CARRIAGE RETURN`, and `SPACE` . These will show as blank glyphs. This is expected behaviour.
+> [!NOTE]
+> Upon exporting, three additional Unicode characters will be added to the font to ensure correct usability: `NULL`, `CARRIAGE RETURN`, and `SPACE` . These will show as blank glyphs. This is expected behaviour.
 
-### 7. Editing your font
+
+<img alt="Exported notification" src="https://github.com/user-attachments/assets/8169686d-3438-4fa6-9387-9ce66509ba47" />
+<img alt="Previewing an exported font" src="https://github.com/user-attachments/assets/976bd125-0a98-4c48-8483-06fd88614728" />
+ce66509ba47" />
+
+### 8. Editing your font
 To edit your exported font, open a new Subsetter window and select the "Load Font" button and open your exported font. 
 Here you can continue to add or remove glyphs.
+
+> [!IMPORTANT]
+> Make sure to press `SELECT ALL` on the toolbar to reselect your glyphs. No glyphs are selected by default when reopening a font.
