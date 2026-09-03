@@ -6,6 +6,9 @@ It allows developers to create optimized, lightweight font packages containing o
 
 Although it _can_ technically work with most monochromatic font files it is not currently a fully-tested font subsetter, and only tested to work properly with Microsoft icon fonts.
 
+> [!TIP]
+> See a full walkthrough for [creating an icon font here](https://github.com/character-map-uwp/Character-Map-UWP/wiki/Guide:-Creating-an-Icon-Font-for-UWP-WinUI3-from-SVG's)
+
 ---
 
 ## How to Use the Subsetter
